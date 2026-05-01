@@ -1,0 +1,122 @@
+[
+  {
+    "issueId": "TASK-101",
+    "developerId": "DEV001",
+    "title": "Implement user authentication",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-05T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 20
+  },
+  {
+    "issueId": "TASK-102",
+    "developerId": "DEV001",
+    "title": "Fix payment gateway integration",
+    "status": "Done",
+    "startDate": "2024-04-06T09:00:00Z",
+    "doneDate": "2024-04-08T15:00:00Z",
+    "estimatedHours": 8,
+    "actualHours": 10
+  },
+  {
+    "issueId": "TASK-103",
+    "developerId": "DEV001",
+    "title": "Add API rate limiting",
+    "status": "Done",
+    "startDate": "2024-04-10T09:00:00Z",
+    "doneDate": "2024-04-12T16:00:00Z",
+    "estimatedHours": 12,
+    "actualHours": 11
+  },
+  {
+    "issueId": "TASK-201",
+    "developerId": "DEV002",
+    "title": "Database migration script",
+    "status": "Done",
+    "startDate": "2024-04-02T09:00:00Z",
+    "doneDate": "2024-04-10T17:00:00Z",
+    "estimatedHours": 24,
+    "actualHours": 32
+  },
+  {
+    "issueId": "TASK-202",
+    "developerId": "DEV002",
+    "title": "Update documentation",
+    "status": "Done",
+    "startDate": "2024-04-11T09:00:00Z",
+    "doneDate": "2024-04-13T14:00:00Z",
+    "estimatedHours": 8,
+    "actualHours": 9
+  },
+  {
+    "issueId": "TASK-301",
+    "developerId": "DEV003",
+    "title": "Redesign dashboard UI",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-04T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 14
+  },
+  {
+    "issueId": "TASK-302",
+    "developerId": "DEV003",
+    "title": "Implement dark mode",
+    "status": "Done",
+    "startDate": "2024-04-05T09:00:00Z",
+    "doneDate": "2024-04-07T16:00:00Z",
+    "estimatedHours": 12,
+    "actualHours": 13
+  },
+  {
+    "issueId": "TASK-303",
+    "developerId": "DEV003",
+    "title": "Mobile responsive fixes",
+    "status": "Done",
+    "startDate": "2024-04-08T09:00:00Z",
+    "doneDate": "2024-04-09T15:00:00Z",
+    "estimatedHours": 8,
+    "actualHours": 7
+  },
+  {
+    "issueId": "TASK-304",
+    "developerId": "DEV003",
+    "title": "Add loading states",
+    "status": "Done",
+    "startDate": "2024-04-10T09:00:00Z",
+    "doneDate": "2024-04-11T14:00:00Z",
+    "estimatedHours": 6,
+    "actualHours": 6
+  },
+  {
+    "issueId": "TASK-401",
+    "developerId": "DEV004",
+    "title": "Optimize database queries",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-03T17:00:00Z",
+    "estimatedHours": 12,
+    "actualHours": 11
+  },
+  {
+    "issueId": "TASK-402",
+    "developerId": "DEV004",
+    "title": "Implement caching layer",
+    "status": "Done",
+    "startDate": "2024-04-04T09:00:00Z",
+    "doneDate": "2024-04-06T16:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 15
+  },
+  {
+    "issueId": "TASK-403",
+    "developerId": "DEV004",
+    "title": "API performance monitoring",
+    "status": "Done",
+    "startDate": "2024-04-08T09:00:00Z",
+    "doneDate": "2024-04-09T17:00:00Z",
+    "estimatedHours": 8,
+    "actualHours": 8
+  }
+]

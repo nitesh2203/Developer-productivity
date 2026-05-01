@@ -1,0 +1,34 @@
+[
+  {
+    "id": "DEV001",
+    "name": "Sarah Chen",
+    "email": "sarah.chen@company.com",
+    "team": "Platform",
+    "role": "Senior Engineer",
+    "joinDate": "2023-01-15"
+  },
+  {
+    "id": "DEV002",
+    "name": "Marcus Johnson",
+    "email": "marcus.j@company.com",
+    "team": "Platform",
+    "role": "Engineer",
+    "joinDate": "2023-06-01"
+  },
+  {
+    "id": "DEV003",
+    "name": "Priya Patel",
+    "email": "priya.p@company.com",
+    "team": "Frontend",
+    "role": "Senior Engineer",
+    "joinDate": "2022-09-10"
+  },
+  {
+    "id": "DEV004",
+    "name": "Alex Rivera",
+    "email": "alex.r@company.com",
+    "team": "Backend",
+    "role": "Staff Engineer",
+    "joinDate": "2021-03-20"
+  }
+]

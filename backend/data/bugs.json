@@ -1,0 +1,38 @@
+[
+  {
+    "bugId": "BUG-001",
+    "developerId": "DEV001",
+    "relatedIssueId": "TASK-101",
+    "title": "Authentication token expires too quickly",
+    "foundDate": "2024-04-08T10:00:00Z",
+    "severity": "medium",
+    "status": "fixed"
+  },
+  {
+    "bugId": "BUG-002",
+    "developerId": "DEV002",
+    "relatedIssueId": "TASK-201",
+    "title": "Migration rollback fails",
+    "foundDate": "2024-04-12T14:00:00Z",
+    "severity": "high",
+    "status": "open"
+  },
+  {
+    "bugId": "BUG-003",
+    "developerId": "DEV002",
+    "relatedIssueId": "TASK-201",
+    "title": "Data inconsistency after migration",
+    "foundDate": "2024-04-13T09:00:00Z",
+    "severity": "high",
+    "status": "open"
+  },
+  {
+    "bugId": "BUG-004",
+    "developerId": "DEV003",
+    "relatedIssueId": "TASK-302",
+    "title": "Dark mode flickers on page load",
+    "foundDate": "2024-04-09T11:00:00Z",
+    "severity": "low",
+    "status": "fixed"
+  }
+]

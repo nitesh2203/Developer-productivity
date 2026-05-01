@@ -1,0 +1,98 @@
+[
+  {
+    "deploymentId": "DEPLOY-001",
+    "prId": "PR-1001",
+    "developerId": "DEV001",
+    "environment": "production",
+    "deployedDate": "2024-04-06T12:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-002",
+    "prId": "PR-1002",
+    "developerId": "DEV001",
+    "environment": "production",
+    "deployedDate": "2024-04-09T14:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-003",
+    "prId": "PR-1003",
+    "developerId": "DEV001",
+    "environment": "production",
+    "deployedDate": "2024-04-13T11:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-004",
+    "prId": "PR-2001",
+    "developerId": "DEV002",
+    "environment": "production",
+    "deployedDate": "2024-04-11T16:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-005",
+    "prId": "PR-2002",
+    "developerId": "DEV002",
+    "environment": "production",
+    "deployedDate": "2024-04-14T12:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-006",
+    "prId": "PR-3001",
+    "developerId": "DEV003",
+    "environment": "production",
+    "deployedDate": "2024-04-05T11:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-007",
+    "prId": "PR-3002",
+    "developerId": "DEV003",
+    "environment": "production",
+    "deployedDate": "2024-04-08T12:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-008",
+    "prId": "PR-3003",
+    "developerId": "DEV003",
+    "environment": "production",
+    "deployedDate": "2024-04-10T11:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-009",
+    "prId": "PR-3004",
+    "developerId": "DEV003",
+    "environment": "production",
+    "deployedDate": "2024-04-12T13:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-010",
+    "prId": "PR-4001",
+    "developerId": "DEV004",
+    "environment": "production",
+    "deployedDate": "2024-04-04T12:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-011",
+    "prId": "PR-4002",
+    "developerId": "DEV004",
+    "environment": "production",
+    "deployedDate": "2024-04-07T11:00:00Z",
+    "status": "success"
+  },
+  {
+    "deploymentId": "DEPLOY-012",
+    "prId": "PR-4003",
+    "developerId": "DEV004",
+    "environment": "production",
+    "deployedDate": "2024-04-10T12:00:00Z",
+    "status": "success"
+  }
+]

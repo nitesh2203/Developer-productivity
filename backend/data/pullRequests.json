@@ -1,0 +1,134 @@
+[
+  {
+    "prId": "PR-1001",
+    "developerId": "DEV001",
+    "issueId": "TASK-101",
+    "title": "Add user authentication endpoints",
+    "openedDate": "2024-04-04T14:00:00Z",
+    "mergedDate": "2024-04-06T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 450,
+    "linesDeleted": 20
+  },
+  {
+    "prId": "PR-1002",
+    "developerId": "DEV001",
+    "issueId": "TASK-102",
+    "title": "Fix payment gateway bug",
+    "openedDate": "2024-04-07T10:00:00Z",
+    "mergedDate": "2024-04-09T11:00:00Z",
+    "status": "merged",
+    "linesAdded": 120,
+    "linesDeleted": 45
+  },
+  {
+    "prId": "PR-1003",
+    "developerId": "DEV001",
+    "issueId": "TASK-103",
+    "title": "Implement rate limiting middleware",
+    "openedDate": "2024-04-11T15:00:00Z",
+    "mergedDate": "2024-04-13T09:00:00Z",
+    "status": "merged",
+    "linesAdded": 200,
+    "linesDeleted": 10
+  },
+  {
+    "prId": "PR-2001",
+    "developerId": "DEV002",
+    "issueId": "TASK-201",
+    "title": "Database schema migration",
+    "openedDate": "2024-04-08T16:00:00Z",
+    "mergedDate": "2024-04-11T14:00:00Z",
+    "status": "merged",
+    "linesAdded": 600,
+    "linesDeleted": 150
+  },
+  {
+    "prId": "PR-2002",
+    "developerId": "DEV002",
+    "issueId": "TASK-202",
+    "title": "Update API documentation",
+    "openedDate": "2024-04-12T11:00:00Z",
+    "mergedDate": "2024-04-14T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 300,
+    "linesDeleted": 80
+  },
+  {
+    "prId": "PR-3001",
+    "developerId": "DEV003",
+    "issueId": "TASK-301",
+    "title": "Dashboard UI redesign",
+    "openedDate": "2024-04-03T16:00:00Z",
+    "mergedDate": "2024-04-05T09:00:00Z",
+    "status": "merged",
+    "linesAdded": 800,
+    "linesDeleted": 400
+  },
+  {
+    "prId": "PR-3002",
+    "developerId": "DEV003",
+    "issueId": "TASK-302",
+    "title": "Add dark mode support",
+    "openedDate": "2024-04-06T14:00:00Z",
+    "mergedDate": "2024-04-08T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 350,
+    "linesDeleted": 50
+  },
+  {
+    "prId": "PR-3003",
+    "developerId": "DEV003",
+    "issueId": "TASK-303",
+    "title": "Mobile responsive improvements",
+    "openedDate": "2024-04-08T16:00:00Z",
+    "mergedDate": "2024-04-10T09:00:00Z",
+    "status": "merged",
+    "linesAdded": 250,
+    "linesDeleted": 100
+  },
+  {
+    "prId": "PR-3004",
+    "developerId": "DEV003",
+    "issueId": "TASK-304",
+    "title": "Add loading states to components",
+    "openedDate": "2024-04-10T15:00:00Z",
+    "mergedDate": "2024-04-12T11:00:00Z",
+    "status": "merged",
+    "linesAdded": 180,
+    "linesDeleted": 30
+  },
+  {
+    "prId": "PR-4001",
+    "developerId": "DEV004",
+    "issueId": "TASK-401",
+    "title": "Query optimization improvements",
+    "openedDate": "2024-04-02T14:00:00Z",
+    "mergedDate": "2024-04-04T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 220,
+    "linesDeleted": 180
+  },
+  {
+    "prId": "PR-4002",
+    "developerId": "DEV004",
+    "issueId": "TASK-402",
+    "title": "Redis caching implementation",
+    "openedDate": "2024-04-05T15:00:00Z",
+    "mergedDate": "2024-04-07T09:00:00Z",
+    "status": "merged",
+    "linesAdded": 400,
+    "linesDeleted": 50
+  },
+  {
+    "prId": "PR-4003",
+    "developerId": "DEV004",
+    "issueId": "TASK-403",
+    "title": "Add performance monitoring",
+    "openedDate": "2024-04-08T16:00:00Z",
+    "mergedDate": "2024-04-10T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 300,
+    "linesDeleted": 20
+  }
+]
