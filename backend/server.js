@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
-import { calculateMetrics, getInsights, getActionableSteps } from './services/metricsService.js';
+import { calculateMetrics, calculateMetricsFromRawData, buildMetricsOverviewData, getInsights, getActionableSteps } from './services/metricsService.js';
+import { createUser, authenticateUser } from './services/userStore.js';
 import { getDevelopers, getDeveloperById } from './services/developerService.js';
 
 const app = express();
@@ -9,9 +10,57 @@ const PORT = 3001;
 app.use(cors());
 app.use(express.json());
 
+// Root route
+app.get('/', (req, res) => {
+  res.send('Developer Productivity API is running');
+});
+
 // Health check
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: 'Developer Productivity API is running' });
+});
+
+// Authentication routes
+app.post('/api/auth/signup', (req, res) => {
+  try {
+    const { name, email, password } = req.body;
+    const user = createUser({ name, email, password });
+    const safeUser = {
+      id: user.id,
+      name: user.name,
+      email: user.email,
+      role: user.role,
+      createdAt: user.createdAt
+    };
+    res.status(201).json({ message: 'Account created successfully.', user: safeUser });
+  } catch (error) {
+    res.status(400).json({ error: error.message });
+  }
+});
+
+app.post('/api/auth/signin', (req, res) => {
+  try {
+    const { email, password } = req.body;
+    if (!email || !password) {
+      return res.status(400).json({ error: 'Email and password are required.' });
+    }
+
+    const user = authenticateUser(email, password);
+    if (!user) {
+      return res.status(401).json({ error: 'Invalid email or password.' });
+    }
+
+    const safeUser = {
+      id: user.id,
+      name: user.name,
+      email: user.email,
+      role: user.role,
+      createdAt: user.createdAt
+    };
+    res.json({ message: 'Signed in successfully.', user: safeUser });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
 });
 
 // Get all developers
@@ -89,6 +138,33 @@ app.get('/api/dashboard/:developerId', (req, res) => {
     res.json({
       developer,
       metrics,
+      insights,
+      actions
+    });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// Calculate metrics from dynamic raw input
+app.post('/api/metrics/dynamic', (req, res) => {
+  try {
+    const payload = req.body;
+    const metrics = calculateMetricsFromRawData(payload);
+    const insights = getInsights(metrics);
+    const actions = getActionableSteps(metrics);
+    const graphData = buildMetricsOverviewData(metrics);
+
+    const status = graphData.reduce((acc, item) => {
+      acc[item.key] = item.status;
+      return acc;
+    }, {});
+
+    res.json({
+      employee: payload.employee || null,
+      metrics,
+      status,
+      graphData,
       insights,
       actions
     });

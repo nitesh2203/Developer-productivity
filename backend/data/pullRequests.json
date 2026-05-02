@@ -129,6 +129,170 @@
     "mergedDate": "2024-04-10T10:00:00Z",
     "status": "merged",
     "linesAdded": 300,
-    "linesDeleted": 20
+    "linesDeleted": 20  },
+  {
+    "prId": "PR-5001",
+    "developerId": "DEV005",
+    "issueId": "TASK-501",
+    "title": "Improve test automation for release flow",
+    "openedDate": "2024-04-02T10:00:00Z",
+    "mergedDate": "2024-04-03T16:00:00Z",
+    "status": "merged",
+    "linesAdded": 160,
+    "linesDeleted": 18
+  },
+  {
+    "prId": "PR-5002",
+    "developerId": "DEV005",
+    "issueId": "TASK-502",
+    "title": "Update regression test suite",
+    "openedDate": "2024-04-07T11:00:00Z",
+    "mergedDate": "2024-04-08T15:00:00Z",
+    "status": "merged",
+    "linesAdded": 210,
+    "linesDeleted": 22
+  },
+  {
+    "prId": "PR-6001",
+    "developerId": "DEV006",
+    "issueId": "TASK-601",
+    "title": "Automate deployment rollback checks",
+    "openedDate": "2024-04-01T13:00:00Z",
+    "mergedDate": "2024-04-03T15:00:00Z",
+    "status": "merged",
+    "linesAdded": 310,
+    "linesDeleted": 40
+  },
+  {
+    "prId": "PR-6002",
+    "developerId": "DEV006",
+    "issueId": "TASK-602",
+    "title": "Optimize pipeline parallelism",
+    "openedDate": "2024-04-05T10:00:00Z",
+    "mergedDate": "2024-04-06T13:00:00Z",
+    "status": "merged",
+    "linesAdded": 220,
+    "linesDeleted": 26
+  },
+  {
+    "prId": "PR-6003",
+    "developerId": "DEV006",
+    "issueId": "TASK-603",
+    "title": "Add monitoring for CI worker health",
+    "openedDate": "2024-04-10T16:00:00Z",
+    "mergedDate": "2024-04-12T11:00:00Z",
+    "status": "merged",
+    "linesAdded": 180,
+    "linesDeleted": 15
+  },
+  {
+    "prId": "PR-7001",
+    "developerId": "DEV007",
+    "issueId": "TASK-701",
+    "title": "Refine mobile breakpoints",
+    "openedDate": "2024-04-03T11:00:00Z",
+    "mergedDate": "2024-04-05T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 280,
+    "linesDeleted": 65
+  },
+  {
+    "prId": "PR-7002",
+    "developerId": "DEV007",
+    "issueId": "TASK-702",
+    "title": "Improve dashboard animation performance",
+    "openedDate": "2024-04-06T14:00:00Z",
+    "mergedDate": "2024-04-09T12:00:00Z",
+    "status": "merged",
+    "linesAdded": 360,
+    "linesDeleted": 48
+  },
+  {
+    "prId": "PR-7003",
+    "developerId": "DEV007",
+    "issueId": "TASK-703",
+    "title": "Fix responsive layout issues",
+    "openedDate": "2024-04-11T09:00:00Z",
+    "mergedDate": "2024-04-13T11:00:00Z",
+    "status": "merged",
+    "linesAdded": 240,
+    "linesDeleted": 30
+  },
+  {
+    "prId": "PR-8001",
+    "developerId": "DEV008",
+    "issueId": "TASK-801",
+    "title": "Build backend cache invalidation logic",
+    "openedDate": "2024-04-02T09:00:00Z",
+    "mergedDate": "2024-04-03T10:00:00Z",
+    "status": "merged",
+    "linesAdded": 270,
+    "linesDeleted": 45
+  },
+  {
+    "prId": "PR-8002",
+    "developerId": "DEV008",
+    "issueId": "TASK-802",
+    "title": "Add validation to data ingestion API",
+    "openedDate": "2024-04-08T13:00:00Z",
+    "mergedDate": "2024-04-10T12:00:00Z",
+    "status": "merged",
+    "linesAdded": 210,
+    "linesDeleted": 25
+  },
+  {
+    "prId": "PR-9001",
+    "developerId": "DEV009",
+    "issueId": "TASK-901",
+    "title": "Implement platform service health check",
+    "openedDate": "2024-04-04T11:00:00Z",
+    "mergedDate": "2024-04-07T09:00:00Z",
+    "status": "merged",
+    "linesAdded": 190,
+    "linesDeleted": 14
+  },
+  {
+    "prId": "PR-9002",
+    "developerId": "DEV009",
+    "issueId": "TASK-902",
+    "title": "Update platform rollout documentation",
+    "openedDate": "2024-04-09T10:00:00Z",
+    "mergedDate": "2024-04-13T12:00:00Z",
+    "status": "merged",
+    "linesAdded": 140,
+    "linesDeleted": 18
+  },
+  {
+    "prId": "PR-10001",
+    "developerId": "DEV010",
+    "issueId": "TASK-1001",
+    "title": "Improve ETL error handling",
+    "openedDate": "2024-04-01T12:00:00Z",
+    "mergedDate": "2024-04-03T13:00:00Z",
+    "status": "merged",
+    "linesAdded": 320,
+    "linesDeleted": 40
+  },
+  {
+    "prId": "PR-10002",
+    "developerId": "DEV010",
+    "issueId": "TASK-1002",
+    "title": "Tune analytics query performance",
+    "openedDate": "2024-04-05T09:00:00Z",
+    "mergedDate": "2024-04-07T14:00:00Z",
+    "status": "merged",
+    "linesAdded": 240,
+    "linesDeleted": 35
+  },
+  {
+    "prId": "PR-10003",
+    "developerId": "DEV010",
+    "issueId": "TASK-1003",
+    "title": "Standardize data pipeline logging",
+    "openedDate": "2024-04-10T15:00:00Z",
+    "mergedDate": "2024-04-13T16:00:00Z",
+    "status": "merged",
+    "linesAdded": 310,
+    "linesDeleted": 28
   }
 ]

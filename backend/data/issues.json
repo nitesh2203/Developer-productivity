@@ -118,5 +118,195 @@
     "doneDate": "2024-04-09T17:00:00Z",
     "estimatedHours": 8,
     "actualHours": 8
+  },
+  {
+    "issueId": "TASK-501",
+    "developerId": "DEV005",
+    "title": "Improve test automation for release flow",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-03T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 18
+  },
+  {
+    "issueId": "TASK-502",
+    "developerId": "DEV005",
+    "title": "Update regression test suite",
+    "status": "Done",
+    "startDate": "2024-04-06T09:00:00Z",
+    "doneDate": "2024-04-09T15:00:00Z",
+    "estimatedHours": 14,
+    "actualHours": 15
+  },
+  {
+    "issueId": "TASK-503",
+    "developerId": "DEV005",
+    "title": "Strengthen release validation checks",
+    "status": "Done",
+    "startDate": "2024-04-11T09:00:00Z",
+    "doneDate": "2024-04-12T16:00:00Z",
+    "estimatedHours": 10,
+    "actualHours": 11
+  },
+  {
+    "issueId": "TASK-601",
+    "developerId": "DEV006",
+    "title": "Automate deployment rollback checks",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-04T17:00:00Z",
+    "estimatedHours": 18,
+    "actualHours": 20
+  },
+  {
+    "issueId": "TASK-602",
+    "developerId": "DEV006",
+    "title": "Optimize pipeline parallelism",
+    "status": "Done",
+    "startDate": "2024-04-05T09:00:00Z",
+    "doneDate": "2024-04-07T15:00:00Z",
+    "estimatedHours": 14,
+    "actualHours": 14
+  },
+  {
+    "issueId": "TASK-603",
+    "developerId": "DEV006",
+    "title": "Add monitoring for CI worker health",
+    "status": "Done",
+    "startDate": "2024-04-09T09:00:00Z",
+    "doneDate": "2024-04-12T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 18
+  },
+  {
+    "issueId": "TASK-604",
+    "developerId": "DEV006",
+    "title": "Reduce pipeline startup latency",
+    "status": "Done",
+    "startDate": "2024-04-13T09:00:00Z",
+    "doneDate": "2024-04-16T18:00:00Z",
+    "estimatedHours": 20,
+    "actualHours": 22
+  },
+  {
+    "issueId": "TASK-701",
+    "developerId": "DEV007",
+    "title": "Refine mobile breakpoints",
+    "status": "Done",
+    "startDate": "2024-04-02T09:00:00Z",
+    "doneDate": "2024-04-04T17:00:00Z",
+    "estimatedHours": 12,
+    "actualHours": 11
+  },
+  {
+    "issueId": "TASK-702",
+    "developerId": "DEV007",
+    "title": "Improve dashboard animation performance",
+    "status": "Done",
+    "startDate": "2024-04-05T09:00:00Z",
+    "doneDate": "2024-04-07T16:00:00Z",
+    "estimatedHours": 14,
+    "actualHours": 15
+  },
+  {
+    "issueId": "TASK-703",
+    "developerId": "DEV007",
+    "title": "Fix responsive layout issues",
+    "status": "Done",
+    "startDate": "2024-04-09T09:00:00Z",
+    "doneDate": "2024-04-12T17:00:00Z",
+    "estimatedHours": 18,
+    "actualHours": 17
+  },
+  {
+    "issueId": "TASK-801",
+    "developerId": "DEV008",
+    "title": "Build backend cache invalidation logic",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-03T18:00:00Z",
+    "estimatedHours": 14,
+    "actualHours": 15
+  },
+  {
+    "issueId": "TASK-802",
+    "developerId": "DEV008",
+    "title": "Add validation to data ingestion API",
+    "status": "Done",
+    "startDate": "2024-04-06T09:00:00Z",
+    "doneDate": "2024-04-08T16:00:00Z",
+    "estimatedHours": 12,
+    "actualHours": 13
+  },
+  {
+    "issueId": "TASK-901",
+    "developerId": "DEV009",
+    "title": "Implement platform service health check",
+    "status": "Done",
+    "startDate": "2024-04-03T09:00:00Z",
+    "doneDate": "2024-04-07T17:00:00Z",
+    "estimatedHours": 20,
+    "actualHours": 22
+  },
+  {
+    "issueId": "TASK-902",
+    "developerId": "DEV009",
+    "title": "Update platform rollout documentation",
+    "status": "Done",
+    "startDate": "2024-04-08T09:00:00Z",
+    "doneDate": "2024-04-12T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 18
+  },
+  {
+    "issueId": "TASK-903",
+    "developerId": "DEV009",
+    "title": "Standardize platform incident response",
+    "status": "Done",
+    "startDate": "2024-04-13T09:00:00Z",
+    "doneDate": "2024-04-16T18:00:00Z",
+    "estimatedHours": 18,
+    "actualHours": 19
+  },
+  {
+    "issueId": "TASK-1001",
+    "developerId": "DEV010",
+    "title": "Improve ETL error handling",
+    "status": "Done",
+    "startDate": "2024-04-01T09:00:00Z",
+    "doneDate": "2024-04-03T17:00:00Z",
+    "estimatedHours": 16,
+    "actualHours": 17
+  },
+  {
+    "issueId": "TASK-1002",
+    "developerId": "DEV010",
+    "title": "Tune analytics query performance",
+    "status": "Done",
+    "startDate": "2024-04-05T09:00:00Z",
+    "doneDate": "2024-04-07T16:00:00Z",
+    "estimatedHours": 14,
+    "actualHours": 15
+  },
+  {
+    "issueId": "TASK-1003",
+    "developerId": "DEV010",
+    "title": "Standardize data pipeline logging",
+    "status": "Done",
+    "startDate": "2024-04-08T09:00:00Z",
+    "doneDate": "2024-04-10T17:00:00Z",
+    "estimatedHours": 18,
+    "actualHours": 18
+  },
+  {
+    "issueId": "TASK-1004",
+    "developerId": "DEV010",
+    "title": "Add retry logic for failed loads",
+    "status": "Done",
+    "startDate": "2024-04-11T09:00:00Z",
+    "doneDate": "2024-04-12T16:00:00Z",
+    "estimatedHours": 10,
+    "actualHours": 11
   }
 ]

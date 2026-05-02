@@ -1,34 +1,82 @@
 [
   {
     "id": "DEV001",
-    "name": "Sarah Chen",
-    "email": "sarah.chen@company.com",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@company.com",
     "team": "Platform",
     "role": "Senior Engineer",
-    "joinDate": "2023-01-15"
+    "joinDate": "2022-01-10"
   },
   {
     "id": "DEV002",
-    "name": "Marcus Johnson",
-    "email": "marcus.j@company.com",
-    "team": "Platform",
-    "role": "Engineer",
-    "joinDate": "2023-06-01"
+    "name": "Ananya Patel",
+    "email": "ananya.patel@company.com",
+    "team": "Frontend",
+    "role": "Lead Engineer",
+    "joinDate": "2022-03-15"
   },
   {
     "id": "DEV003",
-    "name": "Priya Patel",
-    "email": "priya.p@company.com",
-    "team": "Frontend",
-    "role": "Senior Engineer",
-    "joinDate": "2022-09-10"
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@company.com",
+    "team": "Backend",
+    "role": "Staff Engineer",
+    "joinDate": "2021-11-02"
   },
   {
     "id": "DEV004",
-    "name": "Alex Rivera",
-    "email": "alex.r@company.com",
+    "name": "Priya Reddy",
+    "email": "priya.reddy@company.com",
+    "team": "Data",
+    "role": "Senior Engineer",
+    "joinDate": "2023-02-07"
+  },
+  {
+    "id": "DEV005",
+    "name": "Isha Kapoor",
+    "email": "isha.kapoor@company.com",
+    "team": "QA",
+    "role": "QA Engineer",
+    "joinDate": "2022-07-21"
+  },
+  {
+    "id": "DEV006",
+    "name": "Arjun Singh",
+    "email": "arjun.singh@company.com",
+    "team": "DevOps",
+    "role": "DevOps Engineer",
+    "joinDate": "2021-05-13"
+  },
+  {
+    "id": "DEV007",
+    "name": "Meera Nair",
+    "email": "meera.nair@company.com",
+    "team": "Frontend",
+    "role": "Engineer",
+    "joinDate": "2022-09-30"
+  },
+  {
+    "id": "DEV008",
+    "name": "Kabir Khan",
+    "email": "kabir.khan@company.com",
     "team": "Backend",
-    "role": "Staff Engineer",
-    "joinDate": "2021-03-20"
+    "role": "Engineer",
+    "joinDate": "2023-01-18"
+  },
+  {
+    "id": "DEV009",
+    "name": "Sanya Verma",
+    "email": "sanya.verma@company.com",
+    "team": "Platform",
+    "role": "Engineer",
+    "joinDate": "2022-04-28"
+  },
+  {
+    "id": "DEV010",
+    "name": "Nikhil Mehta",
+    "email": "nikhil.mehta@company.com",
+    "team": "Data",
+    "role": "Engineer",
+    "joinDate": "2023-06-12"
   }
 ]

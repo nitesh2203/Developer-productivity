@@ -34,5 +34,50 @@
     "foundDate": "2024-04-09T11:00:00Z",
     "severity": "low",
     "status": "fixed"
+  },
+  {
+    "bugId": "BUG-005",
+    "developerId": "DEV005",
+    "relatedIssueId": "TASK-502",
+    "title": "Regression test failure in release pipeline",
+    "foundDate": "2024-04-09T10:00:00Z",
+    "severity": "medium",
+    "status": "fixed"
+  },
+  {
+    "bugId": "BUG-006",
+    "developerId": "DEV007",
+    "relatedIssueId": "TASK-702",
+    "title": "Animation stutters during navigation",
+    "foundDate": "2024-04-10T14:00:00Z",
+    "severity": "medium",
+    "status": "fixed"
+  },
+  {
+    "bugId": "BUG-007",
+    "developerId": "DEV009",
+    "relatedIssueId": "TASK-901",
+    "title": "Health check returns false positive",
+    "foundDate": "2024-04-08T16:00:00Z",
+    "severity": "high",
+    "status": "open"
+  },
+  {
+    "bugId": "BUG-008",
+    "developerId": "DEV009",
+    "relatedIssueId": "TASK-902",
+    "title": "Rollout doc has wrong endpoint URLs",
+    "foundDate": "2024-04-11T13:00:00Z",
+    "severity": "low",
+    "status": "fixed"
+  },
+  {
+    "bugId": "BUG-009",
+    "developerId": "DEV010",
+    "relatedIssueId": "TASK-1001",
+    "title": "ETL pipeline drops null rows incorrectly",
+    "foundDate": "2024-04-04T12:00:00Z",
+    "severity": "medium",
+    "status": "fixed"
   }
 ]
